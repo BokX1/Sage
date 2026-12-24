@@ -48,18 +48,28 @@ Backups stay on the same server. Copy `/var/lib/sage/backups` somewhere else now
 
 ## AI keys
 
-All are optional. Add them with `sudo sage config`.
+All are optional, and one is enough. Add them with `sudo sage config`. If a name is not in the file yet, add a line for it.
 
-| Key | What it turns on |
-| --- | --- |
-| `OPENROUTER_API_KEY` | Talking to Sage with free models, and your own rules (paid) |
-| `OPENAI_API_KEY` | General harm detection (free), and talking to Sage (paid) |
-| `TYPESAFE_API_KEY` | Your own rules, directly from the makers of the Jev model (paid) |
-| `GEMINI_API_KEY` | Your own rules with Gemini. Only used with `GEMINI_PAID=1`, because Google trains on what its free tier receives |
+| Key | Talking to Sage | Your own rules | Good to know |
+| --- | --- | --- | --- |
+| `OPENROUTER_API_KEY` | Free models | Yes, paid | Hundreds of models with one key |
+| `OPENAI_API_KEY` | Paid | Yes, paid | Also turns on general harm detection, which is free |
+| `ANTHROPIC_API_KEY` | Paid | Yes, paid | Claude. Checking rules costs more, because Claude has no decision model |
+| `DEEPSEEK_API_KEY` | Paid | No | May train on what it receives |
+| `MOONSHOT_API_KEY` | Paid | No | Kimi. May train on what it receives |
+| `AI_URL` and `AI_MODEL` | Yes | No | Any other provider, or your own server |
+| `TYPESAFE_API_KEY` | No | Yes, paid | Directly from the makers of the Jev model |
+| `GEMINI_API_KEY` | No | Yes, paid | Only used with `GEMINI_PAID=1`, because Google trains on what its free tier receives |
 
-One OpenRouter key with a little credit covers talking and your own rules. To use harm detection as well and still talk for free, add an OpenAI key and set `AI_MODEL=openrouter/free`.
+The cheapest full setup is one OpenRouter key with a little credit. To add harm detection and still talk for free, add an OpenAI key and set `AI_MODEL=openrouter/free`.
 
-Free models can only be used for talking. Sage sends them what staff write to it and the server details needed to answer, never members' messages. Two limits protect you from surprises: `AI_DAILY_LIMIT` for the whole bot, and the setting `ai.daily_cents` for each server.
+**Choosing models.** `AI_MODEL` talks to staff, `AI_RULES_MODEL` checks messages against your rules, and `AI_JUDGE_MODEL` takes a second look at unclear ones. The name picks the provider: `claude-opus-5-6` goes to Claude, `deepseek-v4-pro` to DeepSeek, and a name with a slash, like `z-ai/glm-5.3`, to OpenRouter. Changing the model that checks rules starts every rule's record again.
+
+**Any other provider.** Set `AI_URL` to its address, `AI_KEY` if it needs one, and `AI_MODEL`. It must offer [Open Responses](https://www.openresponses.org) (`/v1/responses`), the shared standard that grew out of OpenAI's API, or Claude's format (an address with `anthropic` in it). Add `AI_PRICE`, like `0.5/2`, so the daily limit is right. Without it, Sage assumes a high price and stops early. A provider that offers neither format can usually be used through OpenRouter.
+
+**Members' messages.** They only go to providers that promise not to train on them. DeepSeek, Kimi and `AI_URL` are left out until you set `AI_PRIVATE=1`. Do that only if you have such an agreement, or run the model yourself. Until then they receive what staff write to Sage and the server details needed to answer. The same goes for free models.
+
+Two limits protect you from surprises: `AI_DAILY_LIMIT` for the whole bot, and the setting `ai.daily_cents` for each server.
 
 ## Running it without the installer
 

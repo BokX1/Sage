@@ -1,7 +1,7 @@
 // Talking to Sage. The AI turns plain words into the same actions the commands use, and can only propose them.
 // Permissions, previews and changes are all handled by code.
 import { ACTIONS, blocked, Ctx, propose, readArgs, run, type Action, type Step } from './actions.ts';
-import { aiOf } from './ai.ts';
+import { aiOf, textOf } from './ai.ts';
 import type { Guild } from './discord.ts';
 import { claim, onButton, onForm } from './interact.ts';
 import { onPost } from './messages.ts';
@@ -116,12 +116,14 @@ export async function talk(c: Ctx, text: string): Promise<Msg> {
     if (chats.size > 200) chats.delete(chats.keys().next().value!);
   };
 
+  // Written once per turn: some models refuse to go on when their instructions change halfway.
+  const about = instructions(c);
   for (let step = 0; step < 5; step++) {
-    const output = await ai.respond(c.g, 'talk', { instructions: instructions(c), input, tools: TOOLS }, 1500);
+    const output = await ai.respond(c.g, 'talk', { instructions: about, input, tools: TOOLS }, 4000);
     input.push(...output);
     const calls = output.filter((o) => o.type === 'function_call');
     if (!calls.length) {
-      const reply = output.filter((o) => o.type === 'message').flatMap((o) => o.content).map((p: any) => p.text ?? p.refusal ?? '').join('').trim();
+      const reply = textOf(output);
       remember();
       if (!reply) throw new Fail('I could not work out an answer. Say it another way, or use a command.');
       return card(unveil(chat.alias, clip(reply, 1800)));

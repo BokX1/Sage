@@ -80,7 +80,7 @@ settings() {
     say 'Create a bot at https://discord.com/developers/applications and copy its token from the Bot page.'
     say 'On that page, also turn on "Server Members Intent" and "Message Content Intent".'
     read -rsp 'Bot token (hidden while you paste): ' token </dev/tty; say ''
-    read -rsp 'OpenRouter key for AI features (optional, press Enter to skip): ' key </dev/tty; say ''
+    read -rsp 'OpenRouter key for AI features (optional, press Enter to skip; others can be added later): ' key </dev/tty; say ''
   fi
   [[ $token$key =~ [[:space:]] ]] && die 'a token or key can’t contain spaces'
   install -d -m 0700 /etc/sage

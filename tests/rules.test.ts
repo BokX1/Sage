@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { after, beforeEach, test } from 'node:test';
 import { punish } from '../src/moderation.ts';
 import { Ctx } from '../src/actions.ts';
-import { routes } from '../src/ai.ts';
+import { routes } from '../src/providers.ts';
 import { anonymous, luck, scoreOf, type Rule } from '../src/rules.ts';
 import type { Env } from '../src/sage.ts';
 import { boot, GUILD, ID, say, textOf, wait } from './fake.ts';

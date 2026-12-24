@@ -15,8 +15,17 @@ export interface Env {
   typesafe?: string;
   gemini?: string;
   geminiPaid: boolean;
+  anthropic?: string;
+  deepseek?: string;
+  kimi?: string;
+  /** Any other provider: its address, key, price, and whether it promised not to train on what it gets. */
+  aiUrl?: string;
+  aiKey?: string;
+  aiPrice?: string;
+  aiPrivate?: boolean;
   model?: string;
   judgeModel?: string;
+  rulesModel?: string;
   dailyLimit: number;
   twitchId?: string;
   twitchSecret?: string;

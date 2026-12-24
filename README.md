@@ -34,7 +34,9 @@ Then invite the bot with the link the installer shows, and run `/setup` in Disco
 | Free AI | Free, with daily limits set by the provider | Also talking to Sage, and general harm detection |
 | Full AI | You pay the AI provider | Also your own rules in plain words, checked on every message |
 
-With full AI, checking 10,000 messages costs roughly $0.07 with one rule and $0.25 with five. Messages that need a closer look cost a little more. These are estimates from the size of each request and the listed price of the default model. You set a daily limit, and when it is reached everything except AI keeps working.
+Bring a key from OpenAI, Claude, DeepSeek, Kimi or OpenRouter, or point Sage at any other provider or your own server. [AI keys](docs/INSTALL.md#ai-keys) shows what each one can do.
+
+With full AI, checking 10,000 messages costs roughly $0.07 with one rule and $0.25 with five. Messages that need a closer look cost a little more. These are estimates from the size of each request and the listed price of the default model, Jev on OpenRouter. You set a daily limit, and when it is reached everything except AI keeps working.
 
 ## Small on purpose
 

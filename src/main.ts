@@ -13,6 +13,7 @@ if (process.argv.includes('--check')) {
 }
 
 const read = (name: string) => process.env[name]?.trim() || undefined;
+const yes = (name: string) => /^(1|true|yes)$/i.test(read(name) ?? '');
 const token = read('DISCORD_TOKEN');
 if (!token) {
   log('error', 'DISCORD_TOKEN is missing. Put it in the settings file and start Sage again.');
@@ -25,9 +26,17 @@ const env: Env = {
   openai: read('OPENAI_API_KEY'),
   typesafe: read('TYPESAFE_API_KEY'),
   gemini: read('GEMINI_API_KEY'),
-  geminiPaid: /^(1|true|yes)$/i.test(read('GEMINI_PAID') ?? ''),
+  geminiPaid: yes('GEMINI_PAID'),
+  anthropic: read('ANTHROPIC_API_KEY'),
+  deepseek: read('DEEPSEEK_API_KEY'),
+  kimi: read('MOONSHOT_API_KEY'),
+  aiUrl: read('AI_URL'),
+  aiKey: read('AI_KEY'),
+  aiPrice: read('AI_PRICE'),
+  aiPrivate: yes('AI_PRIVATE'),
   model: read('AI_MODEL'),
   judgeModel: read('AI_JUDGE_MODEL'),
+  rulesModel: read('AI_RULES_MODEL'),
   dailyLimit: Number(read('AI_DAILY_LIMIT') ?? 1) || 0,
   twitchId: read('TWITCH_CLIENT_ID'),
   twitchSecret: read('TWITCH_CLIENT_SECRET'),

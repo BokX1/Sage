@@ -33,12 +33,13 @@ export const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export class Fake {
   calls: Call[] = [];
-  aiCalls: { path: string; body: any }[] = [];
-  /** Tests replace these to script what the AI says. */
-  respond: (body: any) => any[] | Promise<any[]> = () => [];
+  aiCalls: { path: string; body: any; headers: Record<string, any> }[] = [];
+  /** Tests replace these to script what the AI says. A list is the output of an Open Responses service; anything else is sent as it is. */
+  respond: (body: any) => any = () => [];
   decide: (body: any) => Record<string, number> = () => ({});
   harm: (text: string) => Record<string, number> = () => ({});
-  aiStatus: number | ((path: string) => number) = 200;
+  aiStatus: number | ((path: string, body: any) => number) = 200;
+  aiError = 'scripted failure';
   /** Return something to answer a Discord call differently. */
   intercept: (c: Call) => { status: number; body?: any; headers?: Record<string, string> } | undefined = () => undefined;
   roles = [
@@ -152,13 +153,17 @@ export class Fake {
       res.end(value === undefined ? '' : JSON.stringify(value));
     };
     const path = req.url!;
-    if (/\/(responses|systemone|moderations|decisions)$/.test(path)) {
-      this.aiCalls.push({ path, body });
-      const status = typeof this.aiStatus === 'number' ? this.aiStatus : this.aiStatus(path);
-      if (status !== 200) return reply(status, { error: 'scripted failure' });
+    if (/\/(responses|v1\/messages|systemone|moderations|decisions)$/.test(path)) {
+      this.aiCalls.push({ path, body, headers: req.headers });
+      const status = typeof this.aiStatus === 'number' ? this.aiStatus : this.aiStatus(path, body);
+      if (status !== 200) return reply(status, { error: this.aiError });
       const usage = { input_tokens: 500, output_tokens: 50 };
-      if (path.endsWith('responses')) return reply(200, { output: await this.respond(body), usage });
+      if (/(responses|messages)$/.test(path)) {
+        const output = await this.respond(body);
+        return reply(200, Array.isArray(output) ? { output, status: 'completed', usage } : { usage, ...output });
+      }
       if (path.endsWith('moderations')) return reply(200, { results: [{ category_scores: this.harm(body.input) }] });
+      if (Array.isArray(body.questions)) return reply(200, { answers: Object.entries(this.decide(body)).map(([name, probability]) => ({ type: 'predicate', name, probability })), usage });
       return reply(200, { answers: Object.fromEntries(Object.entries(this.decide(body)).map(([k, v]) => [k, { type: 'noul', noul: v }])), usage });
     }
     const call: Call = { method: req.method!, path, body, reason: decodeURIComponent(String(req.headers['x-audit-log-reason'] ?? '')) };

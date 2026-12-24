@@ -16,6 +16,8 @@ Sage was rebuilt from scratch as a moderation bot. It is a new program: settings
 - Reports, tickets, forms, suggestions, and appeals that also work for banned members.
 - Welcomes, automatic and temporary roles, role buttons, custom commands, scheduled and sticky posts, clean-up and reminders.
 - Levels, starboard, polls, giveaways, birthdays, highlights, invite tracking, temporary voice channels, counters, and alerts for RSS, YouTube, Reddit and Twitch.
+- Works with OpenAI, Claude, DeepSeek, Kimi, OpenRouter, or any provider or own server that offers Open Responses or Claude's format (`AI_URL`). One OpenAI or Claude key is now enough for talking and your own rules.
+- `AI_RULES_MODEL` chooses the model that checks your rules, including free and open ones on OpenRouter.
 - A one-line installer for Ubuntu and Oracle Linux, and a `sage` command for updates, rollback, backups and removal.
 
 ### Changed
@@ -32,5 +34,6 @@ Sage was rebuilt from scratch as a moderation bot. It is a new program: settings
 ### Security
 
 - AI can only propose changes. Code checks the permissions of the person who applies them.
-- Members' messages are never sent to a provider tier that trains on them. Usernames and IDs are removed first.
+- Members' messages are never sent to a provider tier that trains on them. Usernames and IDs are removed first. DeepSeek, Kimi and unknown providers never receive them unless you confirm with `AI_PRIVATE=1`.
+- An AI answer that was cut off or refused is dropped whole, so half a change can't be proposed.
 - Flagged images are never stored. After 30 days, the message text behind a case is deleted.
