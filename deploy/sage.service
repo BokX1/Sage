@@ -1,0 +1,49 @@
+[Unit]
+Description=Sage, a Discord moderation bot
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+User=sage
+Group=sage
+StateDirectory=sage
+StateDirectoryMode=0750
+WorkingDirectory=/var/lib/sage
+# The converted TypeScript is kept between starts, which saves about 35MB of memory.
+Environment=NODE_COMPILE_CACHE=/var/lib/sage/cache
+Environment=MALLOC_ARENA_MAX=1
+Environment="NODE_OPTIONS=--max-old-space-size=64 --max-semi-space-size=2 --disable-warning=ExperimentalWarning"
+Environment=SAGE_DB=/var/lib/sage/sage.db
+EnvironmentFile=/etc/sage/sage.env
+ExecStart=/opt/sage/current/node/bin/node /opt/sage/current/src/main.ts
+Restart=always
+RestartSec=5
+# 78 means restarting can't help, for example because Discord refused the token.
+RestartPreventExitStatus=78
+MemoryMax=128M
+
+# Sage needs the internet and its own folder, and nothing else.
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectControlGroups=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

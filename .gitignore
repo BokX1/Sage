@@ -1,41 +1,20 @@
-# Runtime and build artifacts
 node_modules/
 dist/
 coverage/
-*.tgz
 data/
+*.tgz
+*.log
+*.db
+*.db-*
 
-# Local environment and secrets
+# Secrets
 .env
 .env.*
 *.env
 !.env.example
 
-# Local logs
-npm-debug.log*
-pnpm-debug.log*
-
-# OS and tooling artifacts
+# Local only
 .DS_Store
-
-# Local workspace (untracked)
 .agent/
 /AGENTS.md
-
-# Python
-__pycache__/
-*.pyc
-
-
-# Local Prisma development databases
-prisma/*.db
-prisma/*.db-journal
-# Track Prisma migration files in VCS.
-!prisma/migrations/
-!prisma/migrations/**
-
-# Root-local compatibility shims (canonical shared configs live in config/tooling)
-/tsconfig.json
-/vitest.config.mjs
-/docker-compose.yml
-/.prettierrc
+/website/
