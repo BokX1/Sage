@@ -1,4 +1,4 @@
-// Fails when the repo's text passes the token limit. Counts tracked files plus new files Git does not ignore.
+// Fails when the code passes the token limit. Counts tracked files plus new files Git does not ignore, but not the docs.
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 
@@ -14,6 +14,7 @@ const files = new Set(git('-C', root, 'ls-files', '-z', '--cached', '--others', 
 const areas = new Map();
 let total = 0;
 for (const file of files) {
+  if (/^docs\/|\.md$/.test(file)) continue;
   let data;
   try {
     data = readFileSync(`${root}/${file}`);

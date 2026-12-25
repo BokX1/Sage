@@ -1,14 +1,30 @@
-# Commands and settings
+<a id="top"></a>
 
 <!-- Made by "node scripts/check-docs.mjs --write". Do not edit by hand. -->
 
-Staff can also ask for any of these in plain words: "Sage, lock this channel". Options in **bold** are required.
-The owner can change who may use a command with `/access set`.
+<h1 align="center">💬 Commands and settings</h1>
 
-## Everyone
+<p align="center">
+  <img src="art/sprig.svg" alt="" width="240"><br>
+  <strong>104 commands and 47 settings</strong><br>
+  <a href="#everyone">👋 Everyone</a> ·
+  <a href="#moderators">🔨 Moderators</a> ·
+  <a href="#admins">🛠️ Admins</a> ·
+  <a href="#owner">👑 Owner</a> ·
+  <a href="#settings">⚙️ Settings</a>
+</p>
+
+> [!TIP]
+> Staff can also ask for any of these in plain words: "Sage, lock this channel".
+
+Options in **bold** are required. The owner can change who may use a command with `/access set`.
+
+<a id="everyone"></a>
+
+## 👋 Everyone
 
 | Command | What it does | Options |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `/afk` | Tell people that you are away | why |
 | `/birthday remove` | Forget your birthday |  |
 | `/birthday set` | Save your birthday; the year is never asked | **day**, **month** |
@@ -26,10 +42,14 @@ The owner can change who may use a command with `/access set`.
 | `/report` | Tell staff about a member | **who** |
 | `/suggest` | Suggest something for the server | **idea** |
 
-## Moderators
+<p align="right"><a href="README.md">📚 All docs</a> · <a href="#top">⬆️ Back to top</a></p>
+
+<a id="moderators"></a>
+
+## 🔨 Moderators
 
 | Command | What it does | Options |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `/automod list` | Show Discord’s own AutoMod rules |  |
 | `/ban` | Ban someone, for good or for a while | **who**, why, for, delete_days |
 | `/case list` | Show recent cases | who, by |
@@ -82,10 +102,14 @@ The owner can change who may use a command with `/access set`.
 | `/untimeout` | End a timeout early | **who**, why |
 | `/warn` | Warn a member | **who**, why |
 
-## Admins
+<p align="right"><a href="README.md">📚 All docs</a> · <a href="#top">⬆️ Back to top</a></p>
+
+<a id="admins"></a>
+
+## 🛠️ Admins
 
 | Command | What it does | Options |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `/access list` | Show commands with changed access |  |
 | `/automod add` | Add a Discord AutoMod rule, which blocks messages before they appear | **name**, **type**, words, mentions, timeout |
 | `/automod remove` | Delete a Discord AutoMod rule | **name** |
@@ -121,20 +145,28 @@ The owner can change who may use a command with `/access set`.
 | `/ticket panel` | Post a button that opens private tickets | channel, text, label |
 | `/verify` | Post a button that gives members a role when they verify | **role**, channel, question, answer |
 
-## Owner
+<p align="right"><a href="README.md">📚 All docs</a> · <a href="#top">⬆️ Back to top</a></p>
+
+<a id="owner"></a>
+
+## 👑 Owner
 
 | Command | What it does | Options |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `/access reset` | Put a command’s access back to normal | **command** |
 | `/access set` | Choose who can use a command | **command**, level, role |
 | `/snapshot restore` | Bring back deleted roles and channels | id |
 
-## Settings
+<p align="right"><a href="README.md">📚 All docs</a> · <a href="#top">⬆️ Back to top</a></p>
+
+<a id="settings"></a>
+
+## ⚙️ Settings
 
 Change them with `/set`, or by asking Sage.
 
 | Setting | What it is | Default |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `log.mod` | Where cases and changes are logged |  |
 | `log.messages` | Where edited and deleted messages are logged |  |
 | `log.members` | Where joins, leaves and role changes are logged |  |
@@ -182,3 +214,5 @@ Change them with `/set`, or by asking Sage.
 | `birthdays.role` | Role for people whose birthday it is |  |
 | `birthdays.text` | Birthday text | 🎂 Happy birthday, {user}! |
 | `voice.create` | Joining this voice channel creates a temporary one |  |
+
+<p align="right"><a href="README.md">📚 All docs</a> · <a href="#top">⬆️ Back to top</a></p>

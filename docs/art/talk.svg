@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 356" role="img" aria-labelledby="t d">
+<title id="t">Asking Sage for a change in plain words</title>
+<desc id="d">A moderator writes: Sage, be stricter about scam links in #trading, but not for Trusted. Sage answers with the new filter, says that in the last 7 days it would have caught 12 of 4,318 messages, and offers Apply, Edit and Cancel. After Apply, Sage confirms and offers Undo.</desc>
+<style>
+svg{--bg:#fff;--top:#f7faf1;--edge:#d5e0c5;--ink:#1f2a1a;--dim:#66745c;--card:#f5f7f1;--btn:#e5eadc;--mod:#9b6a1d;--link:#2f66a8;--linkbg:#e4eefb;--me:#4a7c23;--cur:#1f2a1a;--cure:#fff}
+@media (prefers-color-scheme:dark){svg{--bg:#0e1219;--top:#0b0e14;--edge:#222b3a;--ink:#e4e8ef;--dim:#8595ab;--card:#161b27;--btn:#2a3445;--mod:#d4a96a;--link:#9dbcfa;--linkbg:#1c2740;--me:#9cd65a;--cur:#fff;--cure:#0b0e14}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:17px;fill:var(--ink)}
+.b{font-weight:650}.m{fill:var(--link);font-weight:550}
+.dim{fill:var(--dim);font-size:14px}.who{font-weight:650}
+.btn{fill:var(--btn)}.btn.go{fill:#3f7a1f}.lab{font-size:15.5px;font-weight:600;text-anchor:middle}.lab.go{fill:#fff}
+.type{animation:type 14s -4.9s linear infinite}
+.sage{animation:sage 14s -4.9s infinite}
+.dots{opacity:0;animation:dots 14s -4.9s infinite}
+.dots circle{fill:var(--dim);animation:bob 1s ease-in-out infinite alternate}
+.ask{animation:ask 14s -4.9s infinite}
+.done{opacity:0;animation:done 14s -4.9s infinite}
+.cur{opacity:0;animation:cur 14s -4.9s cubic-bezier(.5,0,.2,1) infinite}
+.go-press{transform-box:fill-box;transform-origin:center;animation:press 14s -4.9s infinite}
+@keyframes type{0%,3%{transform:scaleX(0)}17%,100%{transform:scaleX(1)}}
+@keyframes sage{0%,20%{opacity:0}21%,100%{opacity:1}}
+@keyframes dots{0%,20%{opacity:0}21%,29%{opacity:1}30%,100%{opacity:0}}
+@keyframes bob{to{transform:translateY(-5px)}}
+@keyframes ask{0%,30%{opacity:0;transform:translateY(8px)}32.5%,64%{opacity:1;transform:none}64.5%,100%{opacity:0;transform:none}}
+@keyframes done{0%,64%{opacity:0}64.5%,100%{opacity:1}}
+@keyframes cur{0%,46%{opacity:0;transform:translate(330px,70px)}49%{opacity:1;transform:translate(330px,70px)}59%,66%{opacity:1;transform:none}72%,100%{opacity:0;transform:translate(70px,50px)}}
+@keyframes press{0%,61%{transform:none}62.5%{transform:scale(.94)}64%,100%{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="card"><rect width="880" height="356" rx="16"/></clipPath>
+<clipPath id="typed"><rect class="type" x="84" y="86" width="780" height="34"/></clipPath>
+<linearGradient id="skin" x2="1" y2="1"><stop stop-color="#78b846"/><stop offset="1" stop-color="#2d5016"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="880" height="356" fill="var(--bg)"/>
+<rect width="880" height="50" fill="var(--top)"/>
+<path stroke="var(--edge)" d="M0 50H880"/>
+<path fill="none" stroke="var(--dim)" stroke-width="2" stroke-linecap="round" d="M33 17L30 33M41 17L38 33M27 22H44M26 28.5H43"/>
+<text class="who" x="54" y="31">sage-staff</text>
+<path stroke="var(--edge)" d="M151 16V34"/>
+<text class="dim" x="164" y="30.5">Reports, appeals and alerts</text>
+<circle cx="48" cy="92" r="21" fill="#d4a96a"/>
+<circle cx="48" cy="86" r="7.5" fill="#5a3c0f"/><path fill="#5a3c0f" d="M34 107A14 12 0 0 1 62 107A21 21 0 0 1 34 107Z"/>
+<text class="who" x="84" y="84" fill="var(--mod)" style="fill:var(--mod)">Mika</text><text class="dim" x="128" y="84">14:02</text>
+<g clip-path="url(#typed)"><text x="84" y="108">Sage, be stricter about scam links in <tspan class="m">#trading</tspan>, but not for Trusted.</text></g>
+<g class="sage">
+<rect x="27" y="137" width="42" height="42" rx="21" fill="url(#skin)"/>
+<g transform="translate(37 170) rotate(-48) scale(.3)"><path fill="#f3f9e8" d="M0 0C12-30 58-34 100 0C58 32 12 28 0 0Z"/><path stroke="#4a7c23" stroke-width="5" stroke-linecap="round" d="M-14 0H72"/></g>
+<text class="who" x="84" y="153" style="fill:var(--me)">Sage</text>
+<rect x="128" y="139" width="36" height="18" rx="4" fill="#5865f2"/><text x="146" y="152.5" style="font-size:11.5px;font-weight:700;fill:#fff;text-anchor:middle">APP</text>
+<text class="dim" x="174" y="153">14:02</text>
+</g>
+<g class="dots"><circle cx="90" cy="180" r="4"/><circle cx="104" cy="180" r="4" style="animation-delay:-.3s"/><circle cx="118" cy="180" r="4" style="animation-delay:-.6s"/></g>
+<g class="ask">
+<rect x="84" y="168" width="700" height="108" rx="6" fill="var(--card)"/><path fill="#4a6fa5" d="M90 168H88V276H90A6 6 0 0 1 84 270V174A6 6 0 0 1 90 168Z"/>
+<text x="106" y="200"><tspan class="b">New filter:</tspan> <tspan class="b">scam</tspan> → timeout 1h · only in <tspan class="m">#trading</tspan> · ignores <tspan class="m">@Trusted</tspan></text>
+<text x="106" y="230">In the last 7 days this would have caught <tspan class="b">12</tspan> of 4,318 messages,</text>
+<text x="106" y="254">from 9 members.</text>
+<g class="go-press"><rect class="btn go" x="84" y="292" width="82" height="36" rx="8"/><text class="lab go" x="125" y="315.5">Apply</text></g>
+<rect class="btn " x="176" y="292" width="70" height="36" rx="8"/><text class="lab " x="211" y="315.5">Edit</text>
+<rect class="btn " x="256" y="292" width="86" height="36" rx="8"/><text class="lab " x="299" y="315.5">Cancel</text>
+</g>
+<g class="done">
+<rect x="84" y="168" width="700" height="54" rx="6" fill="var(--card)"/><path fill="#4a7c23" d="M90 168H88V222H90A6 6 0 0 1 84 216V174A6 6 0 0 1 90 168Z"/>
+<text x="106" y="201">Added filter 6: <tspan class="b">scam</tspan> → timeout 1h · only in <tspan class="m">#trading</tspan> · ignores <tspan class="m">@Trusted</tspan></text>
+<g transform="translate(0 -54)"><rect class="btn " x="84" y="292" width="78" height="36" rx="8"/><text class="lab " x="123" y="315.5">Undo</text></g>
+</g>
+<path class="cur" fill="var(--cur)" stroke="var(--cure)" stroke-width="1.5" stroke-linejoin="round" d="M138 306V328L143.5 323L147 331L151 329.3L147.5 321.5H155Z"/>
+</g>
+<rect x=".5" y=".5" width="879" height="355" rx="15.5" fill="none" stroke="var(--edge)"/>
+</svg>

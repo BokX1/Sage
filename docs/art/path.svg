@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 336" role="img" aria-labelledby="t d">
+<title id="t">How a message is judged</title>
+<desc id="d">Every message first meets Discord AutoMod, then Sage's local filters. Both work without AI. What is left goes to a decision model that answers yes or no for each of your rules, and most messages are fine and stay. Only unclear messages, and ones a rule would act on, get a second opinion. Code, not a model, decides what happens.</desc>
+<style>
+svg{--bg:#fbfdf7;--edge:#d5e0c5;--ink:#1f2a1a;--dim:#5b6a51;--band:#cbe0ad;--band2:#bcd6f2;--off:#f3c9c2;--node:#fff;--ring:#4a7c23;--ring2:#356b95;--ok:#3f7a1f;--bad:#b83a3a;--hot:#b0741a;--z1:#f1f7e6;--z2:#eef4fb;--z3:#faf4e8}
+@media (prefers-color-scheme:dark){svg{--bg:#0b0e14;--edge:#222b3a;--ink:#e4e8ef;--dim:#a0b1c5;--band:#24401a;--band2:#1f3757;--off:#54261f;--node:#0b0e14;--ring:#78b846;--ring2:#7aa2f7;--ok:#b8e87e;--bad:#e8866a;--hot:#f0c070;--z1:#0e1510;--z2:#0d131f;--z3:#15130f}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:15px;fill:var(--dim);text-anchor:middle}
+.h{font-size:17px;font-weight:650;fill:var(--ink)}
+.z{font-size:14.5px;font-weight:650}.l{font-size:14.5px;font-weight:600}
+.g{fill:var(--ring)}.b{fill:var(--ring2)}.o{fill:var(--hot)}.r{fill:var(--bad)}.s{fill:var(--ok);text-anchor:start}
+.msg{animation:go 11s linear infinite}.ok{fill:var(--ok)}.bad{fill:var(--bad)}.hot{fill:var(--hot)}
+.pulse{fill:none;stroke:var(--hot);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pulse 2.75s ease-out infinite;opacity:.35}
+@keyframes go{0%{offset-distance:0%;opacity:1}84%{opacity:1}97%,100%{offset-distance:100%;opacity:0}}
+@keyframes pulse{0%{transform:scale(.8);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="card"><rect width="880" height="336" rx="16"/></clipPath>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x2="880"><stop stop-color="var(--band)" stop-opacity="0"/><stop offset=".08" stop-color="var(--band)"/><stop offset=".36" stop-color="var(--band)"/><stop offset=".48" stop-color="var(--band2)"/></linearGradient>
+<linearGradient id="up" gradientUnits="userSpaceOnUse" x1="450" x2="606"><stop stop-color="var(--band2)"/><stop offset="1" stop-color="var(--band2)" stop-opacity="0"/></linearGradient>
+<linearGradient id="up2" gradientUnits="userSpaceOnUse" x1="622" x2="750"><stop stop-color="var(--band2)"/><stop offset="1" stop-color="var(--band2)" stop-opacity="0"/></linearGradient>
+<linearGradient id="down" gradientUnits="userSpaceOnUse" y1="150" y2="222" x2="0"><stop stop-color="var(--off)"/><stop offset="1" stop-color="var(--off)" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="880" height="336" fill="var(--bg)"/>
+<path fill="var(--z1)" d="M0 0H352V336H0Z"/><path fill="var(--z2)" d="M352 0H704V336H352Z"/><path fill="var(--z3)" d="M704 0H880V336H704Z"/>
+<path stroke="var(--edge)" stroke-dasharray="3 5" d="M352 0V336M704 0V336"/>
+<text class="z g" x="176" y="33">Works without AI</text>
+<text class="z b" x="528" y="33">Only with an AI key</text>
+<text class="z o" x="792" y="33">Always code</text>
+<path fill="url(#down)" d="M88 150C136 150 148 178 150 222H132C130 184 122 164 88 164Z"/>
+<path fill="url(#down)" d="M264 136C312 136 324 170 326 222H308C306 176 298 150 264 150Z"/>
+<path fill="url(#up)" d="M440 92C510 92 530 62 612 50V100C530 108 510 126 440 126Z"/>
+<path fill="url(#up2)" d="M616 126C680 126 690 104 752 92V108C690 116 680 131 616 131Z"/>
+<path fill="url(#b)" d="M0 92H440V126H616V131H792V136H264V150H88V164H0Z"/>
+<circle class="msg bad" r="4.5" style="offset-path:path('M-10 157H88C134 157 139 184 141 226');offset-distance:2.1%;animation-delay:-0.3s"/>
+<circle class="msg bad" r="4.5" style="offset-path:path('M-10 157H88C134 157 139 184 141 226');offset-distance:35.6%;animation-delay:-4.5s"/>
+<circle class="msg bad" r="4.5" style="offset-path:path('M-10 157H88C134 157 139 184 141 226');offset-distance:69.1%;animation-delay:-8.6s"/>
+<circle class="msg bad" r="4.5" style="offset-path:path('M-10 143H264C310 143 315 172 317 226');offset-distance:14.7%;animation-delay:-1.8s"/>
+<circle class="msg bad" r="4.5" style="offset-path:path('M-10 143H264C310 143 315 172 317 226');offset-distance:48.2%;animation-delay:-6s"/>
+<circle class="msg bad" r="4.5" style="offset-path:path('M-10 143H264C310 143 315 172 317 226');offset-distance:81.7%;animation-delay:-10.2s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 100H440C510 100 530 72 612 62');offset-distance:27.2%;animation-delay:-3.4s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 100H440C510 100 530 72 612 62');offset-distance:60.8%;animation-delay:-7.6s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 100H440C510 100 530 72 612 62');offset-distance:6.3%;animation-delay:-0.8s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 100H440C510 100 530 72 612 62');offset-distance:39.8%;animation-delay:-5s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 110H440C510 110 530 84 612 76');offset-distance:73.3%;animation-delay:-9.2s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 110H440C510 110 530 84 612 76');offset-distance:18.9%;animation-delay:-2.4s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 110H440C510 110 530 84 612 76');offset-distance:52.4%;animation-delay:-6.5s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 110H440C510 110 530 84 612 76');offset-distance:85.9%;animation-delay:-10.7s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 120H440C510 120 530 98 612 90');offset-distance:31.4%;animation-delay:-3.9s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 120H440C510 120 530 98 612 90');offset-distance:65%;animation-delay:-8.1s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 120H440C510 120 530 98 612 90');offset-distance:10.5%;animation-delay:-1.3s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 120H440C510 120 530 98 612 90');offset-distance:44%;animation-delay:-5.5s"/>
+<circle class="msg ok" r="4.5" style="offset-path:path('M-10 131H616C680 131 690 112 752 100');offset-distance:77.5%;animation-delay:-9.7s"/>
+<circle class="msg hot" r="4.5" style="offset-path:path('M-10 131H776');offset-distance:23%;animation-delay:-2.9s"/>
+<circle class="msg hot" r="4.5" style="offset-path:path('M-10 131H776');offset-distance:56.6%;animation-delay:-7.1s"/>
+<rect x="83" y="78" width="10" height="100" rx="5" fill="var(--node)" stroke="var(--ring)" stroke-width="2.5"/>
+<rect x="259" y="78" width="10" height="86" rx="5" fill="var(--node)" stroke="var(--ring)" stroke-width="2.5"/>
+<rect x="435" y="78" width="10" height="72" rx="5" fill="var(--node)" stroke="var(--ring2)" stroke-width="2.5"/>
+<rect x="611" y="112" width="10" height="38" rx="5" fill="var(--node)" stroke="var(--ring2)" stroke-width="2.5"/>
+<circle class="pulse" cx="792" cy="133" r="17"/>
+<circle cx="792" cy="133" r="17" fill="var(--node)" stroke="var(--hot)" stroke-width="2.5"/>
+<path fill="none" stroke="var(--hot)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M787 126L780.5 133L787 140M797 126L803.5 133L797 140"/>
+<text class="l r" x="188" y="206">Removed</text>
+<text class="l s" x="618" y="77">Fine, so it stays</text>
+<text class="h" x="88" y="260">Discord AutoMod</text><text x="88" y="284">stops it before</text><text x="88" y="304">it appears</text>
+<text class="h" x="264" y="260">Local filters</text><text x="264" y="284">15 kinds, run by</text><text x="264" y="304">Sage itself</text>
+<text class="h" x="440" y="260">Decision model</text><text x="440" y="284">yes or no for</text><text x="440" y="304">each of your rules</text>
+<text class="h" x="616" y="260">Second opinion</text><text x="616" y="284">only when unclear</text><text x="616" y="304">or before acting</text>
+<text class="h" x="792" y="260">Code decides</text><text x="792" y="284">a model never picks</text><text x="792" y="304">the punishment</text>
+</g>
+<rect x=".5" y=".5" width="879" height="335" rx="15.5" fill="none" stroke="var(--edge)"/>
+</svg>

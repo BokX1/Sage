@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 384" role="img" aria-labelledby="t d">
+<title id="t">How an AI rule earns its power</title>
+<desc id="d">Three steps, each higher than the last. Watch: it only keeps a record, and staff say if it was right. Suggest: it asks staff, with buttons. Act: it deletes, warns or times out by itself, but never kicks or bans. 149 right answers without a mistake, and an admin's yes, open the last step. If staff reverse 3 of its last 50 actions, it goes back to Suggest.</desc>
+<style>
+svg{--bg:#fbfdf7;--edge:#d5e0c5;--ink:#1f2a1a;--dim:#5b6a51;--c0:#f3f8ea;--c1:#e8f2d8;--c2:#d9ebbf;--e0:#dbe6ca;--e1:#c9dcae;--e2:#a9c983;--no:#c9d6b6;--yes:#4a7c23;--lo:#5c8f35;--hi:#a8cf7a;--stem:#4a7c23;--back:#b83a3a}
+@media (prefers-color-scheme:dark){svg{--bg:#0b0e14;--edge:#222b3a;--ink:#e4e8ef;--dim:#a0b1c5;--c0:#10160f;--c1:#142011;--c2:#1a2e12;--e0:#20301a;--e1:#2b4520;--e2:#4a7c23;--no:#2b3d24;--yes:#9cd65a;--lo:#2d5016;--hi:#78b846;--stem:#5ea832;--back:#e8866a}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:16px;fill:var(--dim)}
+.h{font-size:23px;font-weight:700;fill:var(--ink)}.k{font-weight:650;fill:var(--ink)}.no{fill:var(--back);font-size:15px;text-anchor:middle}
+.row{fill:none;stroke-width:6;stroke-linecap:round;stroke-dasharray:0 10}
+.w{transform-origin:328px 0;animation:12s -5s linear infinite}
+.pop{animation:sway 5s ease-in-out infinite alternate}
+.fall{fill:none;stroke:var(--back);stroke-width:2;stroke-dasharray:2 7;stroke-linecap:round;animation:fall 1.6s linear infinite}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+@keyframes fall{to{stroke-dashoffset:-18}}
+@keyframes w0{0%,12%{transform:scaleX(0)}18.6%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes w1{0%,18.6%{transform:scaleX(0)}25.1%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes w2{0%,25.1%{transform:scaleX(0)}31.7%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes w3{0%,31.7%{transform:scaleX(0)}38.3%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes w4{0%,38.3%{transform:scaleX(0)}44.9%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes w5{0%,44.9%{transform:scaleX(0)}51.4%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes w6{0%,51.4%{transform:scaleX(0)}58%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="skin"><stop stop-color="var(--lo)"/><stop offset="1" stop-color="var(--hi)"/></linearGradient>
+<g id="leaf"><path fill="url(#skin)" d="M0 0C12-30 58-34 100 0C58 32 12 28 0 0Z"/><path fill="none" stroke="var(--bg)" stroke-opacity=".5" stroke-width="2" stroke-linecap="round" d="M0 0H90"/></g>
+<clipPath id="fill"><rect class="w" style="animation-name:w0" x="328" y="227" width="220" height="10"/><rect class="w" style="animation-name:w1" x="328" y="237" width="220" height="10"/><rect class="w" style="animation-name:w2" x="328" y="247" width="220" height="10"/><rect class="w" style="animation-name:w3" x="328" y="257" width="220" height="10"/><rect class="w" style="animation-name:w4" x="328" y="267" width="220" height="10"/><rect class="w" style="animation-name:w5" x="328" y="277" width="220" height="10"/><rect class="w" style="animation-name:w6" x="328" y="287" width="220" height="10"/></clipPath>
+</defs>
+<rect x=".5" y=".5" width="879" height="383" rx="15.5" fill="var(--bg)" stroke="var(--edge)"/>
+<rect x="22" y="190" width="262" height="172" rx="14" fill="var(--c0)" stroke="var(--e0)"/>
+<rect x="309" y="134" width="262" height="228" rx="14" fill="var(--c1)" stroke="var(--e1)"/>
+<rect x="596" y="78" width="262" height="284" rx="14" fill="var(--c2)" stroke="var(--e2)"/>
+<path fill="none" stroke="var(--stem)" stroke-width="3" stroke-linecap="round" d="M238 362C236 340 240 326 238 306"/>
+<g transform="translate(238.1 330.6) rotate(-148.8) scale(0.33999999999999997)"><use href="#leaf" class="pop" style="animation-delay:0s"/></g>
+<g transform="translate(238.3 328) rotate(-27.1) scale(0.36)"><use href="#leaf" class="pop" style="animation-delay:-1s"/></g>
+<g transform="translate(238 306) rotate(-91.6) scale(0.3)"><use href="#leaf" class="pop" style="animation-delay:-2s"/></g>
+<path fill="none" stroke="var(--stem)" stroke-width="3" stroke-linecap="round" d="M786 362C800 326 782 300 812 266"/>
+<g transform="translate(790.6 345.4) rotate(-142.1) scale(0.54)"><use href="#leaf" class="pop" style="animation-delay:0s"/></g>
+<g transform="translate(791.7 337.6) rotate(-24.2) scale(0.5599999999999999)"><use href="#leaf" class="pop" style="animation-delay:-1s"/></g>
+<g transform="translate(792.8 316.9) rotate(-145.2) scale(0.54)"><use href="#leaf" class="pop" style="animation-delay:-2s"/></g>
+<g transform="translate(793.3 309.6) rotate(-28.8) scale(0.5)"><use href="#leaf" class="pop" style="animation-delay:-3s"/></g>
+<g transform="translate(798.3 287.5) rotate(-119.9) scale(0.42000000000000004)"><use href="#leaf" class="pop" style="animation-delay:-4s"/></g>
+<g transform="translate(800 283.7) rotate(-14.2) scale(0.4)"><use href="#leaf" class="pop" style="animation-delay:-5s"/></g>
+<g transform="translate(812 266) rotate(-49) scale(0.36)"><use href="#leaf" class="pop" style="animation-delay:-6s"/></g>
+<text class="h" x="44" y="228">Watch</text>
+<text x="44" y="258">It only keeps a record.</text>
+<text x="44" y="280">Staff say if it was right.</text>
+<text class="h" x="331" y="172">Suggest</text>
+<text x="331" y="202">It asks staff, with buttons.</text>
+<path class="row" stroke="var(--no)" d="M333 232h210M333 242h210M333 252h210M333 262h210M333 272h210M333 282h210M333 292h160"/>
+<path class="row" stroke="var(--yes)" clip-path="url(#fill)" d="M333 232h210M333 242h210M333 252h210M333 262h210M333 272h210M333 282h210M333 292h160"/>
+<text x="331" y="318"><tspan class="k">149 right in a row</tspan>, then</text>
+<text x="331" y="338">an admin’s yes, unlock Act.</text>
+<text class="h" x="618" y="116">Act</text>
+<text x="618" y="146">It deletes, warns or times</text>
+<text x="618" y="168">out by itself.</text>
+<text class="k" x="618" y="204">It never kicks or bans.</text>
+<path class="fall" d="M726 70C706 28 479 34 459 120"/>
+<path fill="none" stroke="var(--back)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M451 113L458 125L469 117"/>
+<text class="no" x="445" y="62" style="text-anchor:end">Staff reversed 3 of its last 50:</text>
+<text class="no" x="445" y="82" style="text-anchor:end">back to asking</text>
+</svg>
