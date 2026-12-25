@@ -170,12 +170,6 @@ Thank you to everyone who has helped build Sage.
   <img src="https://contrib.rocks/image?repo=BokX1/Sage" alt="Sage contributors">
 </a>
 
-<br>
-
-<a href="https://starchart.cc/BokX1/Sage">
-  <img src="https://starchart.cc/BokX1/Sage.svg?variant=adaptive" alt="Stars over time">
-</a>
-
 <p align="center">
   <img src="docs/art/sprig.svg" alt="" width="240"><br>
   <a href="CODE_OF_CONDUCT.md">Code of conduct</a> · <a href="SECURITY.md">Security</a> · <a href="LICENSE">MIT license</a> · <a href="#top">⬆️ Back to top</a>
