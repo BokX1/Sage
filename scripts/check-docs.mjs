@@ -66,7 +66,8 @@ for (const file of files) {
 }
 
 const { version } = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
-if (!readFileSync(join(root, 'README.md'), 'utf8').includes(`/Version-${version}-`)) problems.push(`The version badge in README.md should say ${version}`);
+// Badge addresses write a dash as two.
+if (!readFileSync(join(root, 'README.md'), 'utf8').includes(`/Version-${version.replaceAll('-', '--')}-`)) problems.push(`The version badge in README.md should say ${version}`);
 
 if (problems.length) {
   console.error(problems.join('\n'));

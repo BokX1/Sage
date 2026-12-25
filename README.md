@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-2.0.0-4a7c23?style=for-the-badge&labelColor=1a2e12" alt="Version 2.0.0">
+  <img src="https://img.shields.io/badge/Version-0.1.0--alpha.1-4a7c23?style=for-the-badge&labelColor=1a2e12" alt="Version 0.1.0-alpha.1">
   <a href="https://github.com/BokX1/Sage/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/BokX1/Sage/ci.yml?style=for-the-badge&label=Build&labelColor=1a2e12" alt="Build status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4a7c23?style=for-the-badge&labelColor=1a2e12" alt="MIT license"></a>
   <a href="https://github.com/BokX1/Sage/stargazers"><img src="https://img.shields.io/github/stars/BokX1/Sage?style=for-the-badge&logo=github&color=4a7c23&labelColor=1a2e12" alt="Stars"></a>
@@ -32,6 +32,9 @@
 > **"Sage, be stricter about scam links in #trading, but not for Trusted."**
 >
 > Sage shows what will change and what it would have caught last week. Nothing happens until you press Apply.
+
+> [!NOTE]
+> **Sage is in alpha.** There may be bugs, and things may still change between updates. Try it on a small server first, and [tell us](https://github.com/BokX1/Sage/issues) what goes wrong.
 
 <a id="different"></a>
 

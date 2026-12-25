@@ -1,6 +1,6 @@
 {
   "name": "sage",
-  "version": "2.0.0",
+  "version": "0.1.0-alpha.1",
   "private": true,
   "description": "A complete, self-hosted Discord moderation bot you run with commands or by talking to it.",
   "license": "MIT",

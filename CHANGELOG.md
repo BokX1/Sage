@@ -22,6 +22,7 @@ Sage was rebuilt from scratch as a moderation bot. It is a new program: settings
 
 ### Changed
 
+- Sage is now in alpha, as version `0.1.0-alpha.1`. The rebuilt bot is a new program, so its numbers start again. The first Sage was 1.0.0.
 - Sage now needs only Node 24 and one SQLite file. The service may use at most 128MB of memory.
 - AI is optional. Without a key, everything except the AI features works.
 
