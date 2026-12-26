@@ -1,0 +1,144 @@
+#!/usr/bin/env bash
+# Looks after an installed Sage. Run "sage help" for the list.
+set -euo pipefail
+
+ROOT=/opt/sage
+DATA=/var/lib/sage
+CONF=/etc/sage/sage.env
+
+die() { printf 'Error: %s\n' "$*" >&2; exit 1; }
+root() { [ "$(id -u)" = 0 ] || die "run this with sudo: sudo sage $1"; }
+node() { (cd / && runuser -u sage -- "$ROOT/current/node/bin/node" --disable-warning=ExperimentalWarning "$@"); }
+prop() { systemctl show -p "$1" --value sage; }
+yes_or_stop() {
+  local answer=
+  read -rp "$1 [y/N] " answer </dev/tty || true
+  case $answer in y | Y | yes) ;; *) die 'stopped, nothing was changed' ;; esac
+}
+
+# Waits until Sage is connected. Fails early when it has given up.
+ready() {
+  local i
+  for i in $(seq 60); do
+    if journalctl -o cat "_SYSTEMD_INVOCATION_ID=$(prop InvocationID)" 2>/dev/null | grep -q 'connected to Discord'; then return 0; fi
+    case $(systemctl is-active sage || true) in failed | inactive) return 1 ;; esac
+    [ "$(prop NRestarts)" -lt 3 ] || return 1
+    sleep 1
+  done
+  return 1
+}
+restart() {
+  systemctl reset-failed sage 2>/dev/null || true
+  systemctl restart sage
+  ready
+}
+last_words() { journalctl -u sage -n 8 -o cat --no-pager >&2 || true; }
+
+status() {
+  local state
+  state=$(systemctl is-active sage || true)
+  echo "Sage:     $state$([ "$state" = active ] && echo " since $(prop ActiveEnterTimestamp)")"
+  echo "Version:  $(basename "$(readlink -f "$ROOT/current")")"
+  if [ "$state" = active ]; then echo "Memory:   $(($(ps -o rss= -p "$(prop MainPID)") / 1024))MB of 128MB"; fi
+  if [ -r "$DATA" ]; then
+    echo "Database: $(du -ch "$DATA"/sage.db* 2>/dev/null | tail -1 | cut -f1)"
+    echo "Backup:   $(ls -1 "$DATA/backups" 2>/dev/null | tail -1 || true)"
+  fi
+  echo "Last log: $(journalctl -u sage -n 1 -o cat --no-pager 2>/dev/null || true)"
+  [ "$state" = active ]
+}
+
+rollback() {
+  local now previous have want before
+  now=$(readlink -f "$ROOT/current")
+  previous=$(cat "$now/previous" 2>/dev/null || true)
+  [ -n "$previous" ] && [ -d "$previous" ] || die 'there is no earlier version to go back to'
+  want=$(cd / && runuser -u sage -- "$previous/node/bin/node" --disable-warning=ExperimentalWarning "$previous/src/main.ts" --check | sed 's/^ok //')
+  have=$(node "$ROOT/current/deploy/db.mjs" version "$DATA/sage.db" 2>/dev/null || echo 0)
+  before=
+  if [ "$have" -gt "$want" ]; then
+    # The older version can't read the newer database, so the copy from before the update has to come back.
+    before=$(ls -1 "$DATA"/backups/sage-*-before-"$(basename "$now")".db 2>/dev/null | tail -1 || true)
+    [ -n "$before" ] || die 'the older version can’t read the current database, and there is no copy from before the update'
+    [ "${1:-}" = --yes ] || yes_or_stop "This also puts back the database from before the update ($(basename "$before")). Continue?"
+  fi
+  systemctl stop sage || true
+  if [ -n "$before" ]; then put_back "$before"; fi
+  ln -sfn "$previous" "$ROOT/current"
+  units
+  restart || { last_words; die 'the earlier version did not connect either; see "sage logs"'; }
+  echo "Went back to $(basename "$previous")."
+}
+
+put_back() {
+  node "$ROOT/current/deploy/db.mjs" backup "$DATA/sage.db" "$DATA/backups" replaced >/dev/null || true
+  rm -f "$DATA/sage.db-wal" "$DATA/sage.db-shm"
+  install -o sage -g sage -m 0600 "$1" "$DATA/sage.db"
+}
+restore() {
+  local file=${1:-}
+  [ -n "$file" ] || die "say which one: sage restore <file>
+$(ls -1 "$DATA/backups" 2>/dev/null)"
+  [ -f "$file" ] || file="$DATA/backups/$file"
+  [ -f "$file" ] || die "there is no backup called $1"
+  install -o sage -g sage -m 0600 "$file" "$DATA/restore.db"
+  node "$ROOT/current/deploy/db.mjs" version "$DATA/restore.db" >/dev/null || { rm -f "$DATA/restore.db"; die 'that backup is damaged'; }
+  yes_or_stop "Replace the current database with $(basename "$file")? The current one is kept as a backup."
+  systemctl stop sage || true
+  put_back "$DATA/restore.db"
+  rm -f "$DATA/restore.db"
+  restart || { last_words; die 'Sage did not connect; see "sage logs"'; }
+  echo 'Restored.'
+}
+
+units() {
+  install -m 0644 "$ROOT"/current/deploy/sage{,-backup}.service "$ROOT/current/deploy/sage-backup.timer" /etc/systemd/system/
+  systemctl daemon-reload
+}
+
+uninstall() {
+  yes_or_stop 'Remove Sage from this server?'
+  systemctl disable --now sage sage-backup.timer 2>/dev/null || true
+  rm -f /etc/systemd/system/sage.service /etc/systemd/system/sage-backup.service /etc/systemd/system/sage-backup.timer /usr/bin/sage
+  systemctl daemon-reload
+  rm -rf "$ROOT"
+  if [ "${1:-}" = --purge ]; then
+    yes_or_stop "Also delete all settings, cases and backups in $DATA and /etc/sage? This can’t be undone."
+    rm -rf "$DATA" /etc/sage
+    userdel sage 2>/dev/null || true
+    echo 'Sage and all its data are gone.'
+  else echo "Sage is gone. Its data is still in $DATA and /etc/sage. Installing again picks up where it left off."; fi
+}
+
+config() {
+  "${EDITOR:-$(command -v nano || command -v vi)}" "$CONF"
+  restart || { last_words; die 'Sage did not connect; check the settings'; }
+  echo 'Saved, and Sage is connected.'
+  journalctl -u sage -n 20 -o cat --no-pager | grep 'Invite it' | tail -1 || true
+}
+
+case ${1:-help} in
+  status) status ;;
+  logs) shift; journalctl -u sage -o short-iso --no-pager -n 100 "$@" ;;
+  restart) root restart; restart || { last_words; die 'Sage did not connect; see "sage logs"'; }; echo 'Sage is connected.' ;;
+  config) root config; config ;;
+  update) root update; SAGE_REF=${2:-$(cat "$ROOT/ref" 2>/dev/null || echo master)} exec bash "$ROOT/current/install.sh" ;;
+  rollback) root rollback; rollback "${2:-}" ;;
+  backup) root backup; node "$ROOT/current/deploy/db.mjs" backup "$DATA/sage.db" "$DATA/backups" manual ;;
+  restore) root restore; restore "${2:-}" ;;
+  uninstall) root uninstall; uninstall "${2:-}" ;;
+  # Used by the installer.
+  _switch) root _switch; units; restart || { last_words; exit 1; } ;;
+  *) cat <<'HELP'
+sage status            is it running, and how much memory it uses
+sage logs [-f]         recent log lines; -f keeps following
+sage restart           stop and start
+sage config            change the token and AI keys
+sage update            install the newest version; goes back by itself if it fails
+sage rollback          go back to the version before the last update
+sage backup            save a copy of the database now (also happens every day)
+sage restore <file>    put a saved copy back
+sage uninstall         remove Sage; add --purge to delete its data too
+HELP
+    ;;
+esac

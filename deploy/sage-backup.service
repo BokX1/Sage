@@ -1,0 +1,15 @@
+[Unit]
+Description=Back up Sage's database
+ConditionPathExists=/var/lib/sage/sage.db
+
+[Service]
+Type=oneshot
+User=sage
+Group=sage
+ExecStart=/opt/sage/current/node/bin/node --disable-warning=ExperimentalWarning /opt/sage/current/deploy/db.mjs backup /var/lib/sage/sage.db /var/lib/sage/backups
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/lib/sage
+UMask=0077

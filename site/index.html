@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sage. Discord moderation you can talk to.</title>
+<meta name="description" content="Run your whole Discord server with a sentence. Sage is the moderation bot you can talk to. Free, open source and yours to host.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://valkorym.com/sage/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sage">
+<meta property="og:title" content="Sage. Moderation you can talk to.">
+<meta property="og:description" content="Run your whole Discord server with a sentence.">
+<meta property="og:url" content="https://valkorym.com/sage/">
+<meta property="og:image" content="https://valkorym.com/sage/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The word Sage with a sage leaf standing in the middle of it">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="leaf/08.webp" as="image">
+<link rel="stylesheet" href="style.css?v=5">
+<script src="site.js?v=4" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><symbol id="mark" viewBox="0 0 24 24"><path fill="#9bb67a" d="M12 1.5c5.2 4 7 8.2 6 12.3-.8 3.2-3.1 5.2-6 5.7-2.9-.5-5.2-2.5-6-5.7-1-4.1.8-8.3 6-12.3Z"/><path fill="none" stroke="#ecf6ca" stroke-width="1.3" stroke-linecap="round" d="M12 6.5V23M12 11.5l3-2.6M12 11.5 9 8.9M12 15.7l3.7-3.2M12 15.7l-3.7-3.2"/></symbol><use href="#mark"/></svg>Sage</a>
+<nav aria-label="Main"><a href="#talk">Talk</a><a href="#protect">Protect</a><a href="#trust">AI</a><a href="#privacy">Privacy</a><a href="#specs">Specs</a><a href="https://github.com/BokX1/Sage">GitHub</a></nav>
+<a class="btn" href="#install">Get Sage</a>
+</div></header>
+
+<main id="main">
+<section class="hero" data-pin aria-label="Sage">
+<div class="stage">
+<div class="first">
+<h1 class="word" aria-label="Sage"><span class="a" aria-hidden="true">Sa</span><span class="b" aria-hidden="true">ge</span></h1>
+<div class="leaf"><img src="leaf/08.webp" width="330" height="900" alt="A single sage leaf in low light"><canvas width="330" height="900" aria-hidden="true"></canvas></div>
+<div class="intro">
+<p class="say">Moderation you can talk to.</p>
+<p class="sub">For Discord. Free, open source and now in alpha.</p>
+<div class="go"><a class="btn" href="#install">Get Sage</a><a class="more" href="#talk">See it work</a></div>
+</div>
+</div>
+<div class="beat b1"><div><b>106</b><span>commands, from bans to birthdays</span></div><div><b>128MB</b><span>of memory. About one browser tab.</span></div></div>
+<div class="beat b2"><div><b>0</b><span>ads</span></div><div><b>0</b><span>paywalls</span></div></div>
+</div>
+</section>
+
+<section class="say-it" data-words>
+<p>Put down the hammer. Just say&nbsp;it.</p>
+<div class="film wide" data-film="hammer"><img src="art/hammer.webp" width="1804" height="951" alt="A big wooden hammer with the word BAN burnt into it, resting on the ground. Sage has started to grow around it." loading="lazy"></div>
+</section>
+
+<div class="day">
+<div class="wall" aria-hidden="true"><img src="art/leaves.webp" width="1920" height="1200" alt="" loading="lazy"></div>
+<section class="talk pale" id="talk" data-pin data-steps="4">
+<div class="pin band"><div class="wrap grid">
+<ol class="steps">
+<li><h2>Say it.</h2><p><span>Like you’d text a friend.</span></p></li>
+<li><h2>See it.</h2><p><span>The full change, tested on last week.</span></p></li>
+<li><h2>Apply it.</h2><p><span>Live in one press.</span></p></li>
+<li><h2>Undo it.</h2><p><span>Back in one press.</span></p></li>
+</ol>
+<div><div class="chat" role="group" aria-label="Example conversation with Sage">
+<header>staff</header><div class="feed">
+<ol>
+<li><span class="face a" aria-hidden="true">A</span><strong>Ash</strong><p>Quiet night. No raids.</p></li>
+<li><span class="face" aria-hidden="true">M</span><strong>Mona</strong><p>Finally, some sleep.</p></li>
+<li><span class="face k" aria-hidden="true">K</span><strong>Kai</strong><p>Another scam link in <span class="at">#trading</span>. Third one today.</p></li>
+<li><span class="face" aria-hidden="true">M</span><strong>Mona</strong><p><span class="at">@Sage</span> be stricter about scam links in <span class="at">#trading</span>, but not for <span class="at">@Trusted</span></p></li>
+<li><span class="face s" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg></span><strong>Sage</strong><div><div class="embed"><b>New filter:</b> <b>scam</b> → timeout 1h · only in <span class="at">#trading</span> · ignores <span class="at">@Trusted</span><small>In the last 7 days this would have caught <b>12</b> of 4,318 messages, from 9 members.</small></div><div class="keys"><span class="yes">Apply</span><span>Edit</span><span>Cancel</span></div></div></li>
+<li><span class="face s" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg></span><strong>Sage</strong><div><div class="embed">Added filter 6: <b>scam</b> → timeout 1h · only in <span class="at">#trading</span></div><div class="keys"><span class="back">Undo</span></div></div></li>
+<li><span class="face s" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg></span><strong>Sage</strong><div><div class="embed">Undid #41: Added filter 6</div></div></li>
+</ol></div>
+</div><p class="hint">Example conversation. A few actions, like kicks, can’t be undone.</p></div>
+</div></div>
+</section>
+
+<section class="demo pale" id="demo" hidden aria-label="Try it"><div class="wrap">
+<div class="center"><h2>Your&nbsp;turn.</h2><p class="lead">Pick a request. Press Apply. Watch the server.</p></div>
+<div class="asks" role="group" aria-label="Requests">
+<button type="button" data-ask="lock">Lock #general for now</button>
+<button type="button" data-ask="slow">Slow #memes to one post every 30s</button>
+<button type="button" data-ask="role">Make Kai an Artist for a week</button>
+<button type="button" data-ask="count">Show our member count up top</button>
+</div>
+<div class="server">
+<div class="side" aria-label="The example server">
+<p>Example server</p>
+<ul>
+<li class="new" data-spot="count"><span class="voice">Members: 1,204</span></li>
+<li data-spot="general"><span class="hash">general</span><i>locked</i></li>
+<li data-spot="memes"><span class="hash">memes</span><i>30s</i></li>
+<li><span class="hash">trading</span></li>
+<li class="here"><span class="hash">staff</span></li>
+</ul>
+<ul class="people">
+<li><span class="face" aria-hidden="true">M</span>Mona</li>
+<li data-spot="kai"><span class="face k" aria-hidden="true">K</span>Kai<i>Artist</i></li>
+<li><span class="face s" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mark"/></svg></span>Sage</li>
+</ul>
+</div>
+<div class="chat"><header>staff</header><div role="log" aria-label="Chat"><ol></ol></div></div>
+</div>
+<p class="hint">A demo with ready-made answers. The real Sage understands your own words.</p>
+</div></section>
+</div>
+
+<section class="raid" id="protect">
+<div class="wrap grid">
+<div><h2>Sleep through the&nbsp;raid.</h2><p class="lead">Ten joins in thirty seconds, and Sage shuts the invites for an hour.</p></div>
+<div class="phone act" role="img" aria-label="A phone at 3:07 at night. Ten strangers join at once. Then one message from Sage: possible raid, invites are paused.">
+<div class="screen" aria-hidden="true">
+<p class="clock">3:07<small>Tuesday</small></p>
+<div class="stack"><ul><li><b>#welcome</b><span>free_gift_07 just joined</span></li><li><b>#welcome</b><span>A wild raidlord appeared</span></li><li><b>#welcome</b><span>xX_n00k_Xx is here</span></li><li><b>#welcome</b><span>clickme_4 just landed</span></li><li><b>#welcome</b><span>notabot_99 just joined</span></li><li><b>#welcome</b><span>A wild giveaway.exe appeared</span></li><li><b>#welcome</b><span>zzz_spam is here</span></li><li><b>#welcome</b><span>ur_new_mod just landed</span></li><li><b>#welcome</b><span>free_gift_08 just joined</span></li><li><b>#welcome</b><span>A wild raidlord2 appeared</span></li></ul>
+<div class="note"><span class="face s" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#mark"/></svg></span><div><b>Possible raid</b><span>10 accounts joined within 30s. Invites are paused until 4:07&nbsp;AM.</span></div></div></div>
+</div></div>
+</div>
+</section>
+
+<section class="does" aria-label="More protection"><div class="wrap">
+<div class="bento">
+<article class="act"><h3>Hacked? Welcome&nbsp;back.</h3><p>Sage locks the account, clears the spam and helps the owner back in.</p>
+<div class="scene hack" aria-hidden="true">
+<div class="spam"><div class="msg"><small>#general</small><span class="face k" aria-hidden="true">K</span><strong>Kai</strong><p>FREE GIFT for everyone!! gift-card.example</p></div><div class="msg"><small>#memes</small><span class="face k" aria-hidden="true">K</span><strong>Kai</strong><p>FREE GIFT for everyone!! gift-card.example</p></div><div class="msg"><small>#trading</small><span class="face k" aria-hidden="true">K</span><strong>Kai</strong><p>FREE GIFT for everyone!! gift-card.example</p></div></div>
+<div class="embed"><b>Member may be hacked</b><br>I paused their account and deleted <b>3</b> messages. They were not banned.</div>
+<div class="msg back"><span class="face k" aria-hidden="true">K</span><strong>Kai</strong><p>I’m back. That wasn’t me, sorry!</p></div>
+</div></article>
+<article class="act"><h3>A fair hearing, built&nbsp;in.</h3><p>Members appeal with one button.</p>
+<div class="scene appeal" aria-hidden="true">
+<div class="embed warn"><b>Timed out in Example server</b><br><b>Reason:</b> Posting invites<br><b>Lasts:</b> 1h<div class="keys"><span>Appeal</span></div></div>
+<div class="embed info"><b>Appeal</b><br><span class="at">@Kai</span> appeals <b>case 12</b>.<br>What happened: It was our own server’s invite.<div class="keys"><span class="yes">Accept and undo</span><span>Keep the decision</span></div></div>
+<div class="embed ok">Your appeal was accepted (case 12, <b>Example server</b>).</div>
+</div></article>
+<article><h3>Rewind your&nbsp;server.</h3><p>Roles and channels, saved every day for a week.</p><div class="film" data-film="undo"><img src="art/undo.webp" width="984" height="1066" alt="A dark keyboard. Two keys stand out: Ctrl and Z." loading="lazy"></div></article>
+<article class="act"><h3>Try filters on last&nbsp;week.</h3><p>See what they’d catch before they go live.</p>
+<div class="scene past" aria-hidden="true"><ul><li><small>Mon</small><span>same time tomorrow?</span></li><li class=bad><small>Tue</small><span>FREE GIFT!! gift-card.example</span></li><li><small>Wed</small><span>who broke the bot channel</span></li><li><small>Thu</small><span>co-op tonight, need one more</span></li><li class=bad><small>Fri</small><span>claim your prize gift-card.example</span></li><li><small>Sat</small><span>movie night at 8</span></li><li class=bad><small>Sun</small><span>last chance!! gift-card.example</span></li></ul>
+<div class="embed">In the last 7 days this would have caught <b>12</b> of 4,318 messages, from 9 members.</div></div></article>
+</div>
+</div></section>
+
+<section class="deep" id="commands" data-pin data-deep><div class="pin">
+<div class="wrap center"><h2>106 commands&nbsp;deep.</h2><a class="more" href="https://github.com/BokX1/Sage/blob/master/docs/COMMANDS.md">See them all</a></div>
+<ul aria-label="All commands"><li>/afk</li><li>/birthday remove</li><li>/birthday set</li><li>/help</li><li>/highlight add</li><li>/highlight remove</li><li>/invites</li><li>/level rewards</li><li>/level show</li><li>/level top</li><li>/privacy</li><li>/remind add</li><li>/remind list</li><li>/remind remove</li><li>/reply list</li><li>/report</li><li>/suggest</li><li>/automod list</li><li>/ban</li><li>/case list</li><li>/case reason</li><li>/case search</li><li>/case show</li><li>/changes</li><li>/delete</li><li>/escalate list</li><li>/feed list</li><li>/filter add</li><li>/filter edit</li><li>/filter list</li><li>/filter remove</li><li>/filter switch</li><li>/form list</li><li>/giveaway end</li><li>/giveaway start</li><li>/history</li><li>/image list</li><li>/image unblock</li><li>/kick</li><li>/lock</li><li>/nick</li><li>/note add</li><li>/note remove</li><li>/poll</li><li>/post scheduled</li><li>/purge</li><li>/raid end</li><li>/restore</li><li>/role give</li><li>/role take</li><li>/rule add</li><li>/rule edit</li><li>/rule list</li><li>/rule mode</li><li>/rule remove</li><li>/rule review</li><li>/settings</li><li>/slowmode</li><li>/softban</li><li>/status</li><li>/suggestion</li><li>/ticket close</li><li>/timeout</li><li>/unban</li><li>/undo</li><li>/unlock</li><li>/untimeout</li><li>/warn</li><li>/access list</li><li>/automod add</li><li>/automod remove</li><li>/automod switch</li><li>/clean set</li><li>/clean stop</li><li>/counter add</li><li>/escalate add</li><li>/escalate remove</li><li>/feed add</li><li>/feed remove</li><li>/forget</li><li>/form create</li><li>/form remove</li><li>/level reward</li><li>/level set</li><li>/lockdown</li><li>/massban</li><li>/post cancel</li><li>/post edit</li><li>/post schedule</li><li>/post send</li><li>/post sticky</li><li>/post unstick</li><li>/raid ban</li><li>/reply add</li><li>/reply remove</li><li>/role panel</li><li>/role reaction</li><li>/set</li><li>/setup</li><li>/snapshot list</li><li>/snapshot take</li><li>/ticket panel</li><li>/verify</li><li>/access reset</li><li>/access set</li><li>/snapshot restore</li></ul>
+</div></section>
+
+<section class="trust band" id="trust" data-pin data-xp>
+<div class="pin"><div class="wrap center">
+<h2>AI has to earn&nbsp;it.</h2>
+<p class="lead">149 right calls in a row before a rule acts alone.<sup><a href="#fine" aria-label="Footnote 1">1</a></sup> And it can never kick or ban.</p>
+<div class="pile" role="img" aria-label="Staff check one flagged message after another. After 149 right calls in a row, an admin can let the rule act alone.">
+<ul aria-hidden="true">
+<li><span class="face" aria-hidden="true">J</span><b>jpegking</b><small>#general</small><p>Buy $MOON now. 100x by Friday!!</p><span class="why">May have broken <b>rule 1</b>: No crypto promos <i>97% sure</i></span><em>Right</em></li>
+<li><span class="face" aria-hidden="true">L</span><b>lena.eth</b><small>#memes</small><p>Free airdrop, just connect your wallet</p><span class="why">May have broken <b>rule 1</b>: No crypto promos <i>99% sure</i></span><em>Right</em></li>
+<li><span class="face" aria-hidden="true">T</span><b>tradingtom</b><small>#trading</small><p>My signals made me rich. DM me</p><span class="why">May have broken <b>rule 1</b>: No crypto promos <i>96% sure</i></span><em>Right</em></li>
+<li><span class="face" aria-hidden="true">N</span><b>nova_77</b><small>#general</small><p>Presale ends tonight, get in early</p><span class="why">May have broken <b>rule 1</b>: No crypto promos <i>98% sure</i></span><em>Right</em></li>
+<li><span class="face" aria-hidden="true">B</span><b>bigbags</b><small>#memes</small><p>Send me 1 coin, I send you 2 back</p><span class="why">May have broken <b>rule 1</b>: No crypto promos <i>99% sure</i></span><em>Right</em></li>
+<li><span class="face" aria-hidden="true">R</span><b>rico</b><small>#trading</small><p>Join my pump group, link in bio</p><span class="why">May have broken <b>rule 1</b>: No crypto promos <i>97% sure</i></span><em>Right</em></li>
+<li><span class="face" aria-hidden="true">Z</span><b>zed</b><small>#general</small><p>New token just dropped. Not a scam lol</p><span class="why">May have broken <b>rule 1</b>: No crypto promos <i>96% sure</i></span><em>Right</em></li>
+<li><span class="face" aria-hidden="true">M</span><b>moonboy</b><small>#trading</small><p>Last chance for $MOON, trust me bro</p><span class="why">May have broken <b>rule 1</b>: No crypto promos <i>98% sure</i></span><em>Right</em></li>
+</ul>
+<div class="sent" aria-hidden="true"><span class="face s"><svg viewBox="0 0 24 24"><use href="#mark"/></svg></span><p>Deleted a message from <span class="at">@moonboy</span> in <span class="at">#trading</span><small>Rule 1: No crypto promos</small></p><div class="keys"><span>This was a mistake</span></div></div>
+</div>
+<div class="unlock"><div><strong>Act alone</strong><p><b>149</b> / 149 right in a row</p></div><span class="switch" aria-hidden="true"><i><svg viewBox="0 0 20 20"><path d="M6 10V6.5a4 4 0 0 1 8 0V10"/><rect x="4" y="9" width="12" height="9" rx="2.4"/></svg></i></span></div>
+</div></div>
+</section>
+
+<section class="own" id="privacy">
+<div class="film" data-film="key"><img src="art/key.webp" width="1640" height="984" alt="A worn brass key on dark wood, its handle shaped like a leaf" loading="lazy"></div>
+<div class="wrap">
+<h2>You hold the&nbsp;keys.</h2>
+<p class="lead">Sage lives on your own machine.</p>
+<ul><li>Messages clear after 7&nbsp;days<sup><a href="#fine" aria-label="Footnote 2">2</a></sup></li><li>Usernames stay hidden from AI</li><li>Members manage their data with <b>/privacy</b></li></ul>
+<a class="more" href="privacy/">Privacy policy</a>
+</div></section>
+
+<section class="drop" id="specs">
+<div class="wrap center"><h2>It runs on a&nbsp;potato.</h2><p class="lead">Well, almost. A tiny server is&nbsp;plenty.</p></div>
+<div class="film wide" data-film="potato"><img src="art/potato.webp" width="1804" height="861" alt="A potato on a wooden table, with a network cable plugged into it" loading="lazy"></div>
+<div class="wrap"><dl>
+<div><dt>Memory</dt><dd>128MB, flat out</dd></div>
+<div><dt>Storage</dt><dd>One SQLite file, backed up daily</dd></div>
+<div><dt>System</dt><dd>Ubuntu 20.04+ or Oracle Linux 8+, x64 or ARM</dd></div>
+<div><dt>Updates</dt><dd>One command, with automatic rollback</dd></div>
+<div><dt>AI, if you want it</dt><dd>Claude, OpenAI, DeepSeek, Kimi, OpenRouter, Google (for rules) or your own</dd></div>
+<div><dt>Security</dt><dd>No open ports, no dependencies</dd></div>
+</dl></div>
+</section>
+
+<div class="day alone">
+<div class="wall" aria-hidden="true"><img src="art/leaves.webp" width="1920" height="1200" alt="" loading="lazy"></div>
+<section class="pale price" id="price"><div class="wrap center">
+<h2 class="zero">$0</h2>
+<p class="big">No premium tier.</p>
+<ul class="free act"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path class="bow" d="M6 10V6.5a4 4 0 0 1 8 0V10"/><rect x="4" y="9" width="12" height="9" rx="2.4"/></svg>Raid protection</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path class="bow" d="M6 10V6.5a4 4 0 0 1 8 0V10"/><rect x="4" y="9" width="12" height="9" rx="2.4"/></svg>Tickets</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path class="bow" d="M6 10V6.5a4 4 0 0 1 8 0V10"/><rect x="4" y="9" width="12" height="9" rx="2.4"/></svg>Levels</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path class="bow" d="M6 10V6.5a4 4 0 0 1 8 0V10"/><rect x="4" y="9" width="12" height="9" rx="2.4"/></svg>Role buttons</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path class="bow" d="M6 10V6.5a4 4 0 0 1 8 0V10"/><rect x="4" y="9" width="12" height="9" rx="2.4"/></svg>Giveaways</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path class="bow" d="M6 10V6.5a4 4 0 0 1 8 0V10"/><rect x="4" y="9" width="12" height="9" rx="2.4"/></svg>Twitch alerts</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path class="bow" d="M6 10V6.5a4 4 0 0 1 8 0V10"/><rect x="4" y="9" width="12" height="9" rx="2.4"/></svg>Backups</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path class="bow" d="M6 10V6.5a4 4 0 0 1 8 0V10"/><rect x="4" y="9" width="12" height="9" rx="2.4"/></svg>AI chat</li></ul>
+<p class="lead">Chat with Sage on free AI models. Add your own AI rules for about $0.07 per 10,000&nbsp;messages.<sup><a href="#fine" aria-label="Footnote 3">3</a></sup></p>
+</div></section>
+</div>
+
+<section class="install band" id="install">
+<div class="turn"><img src="leaf/50.webp" width="330" height="900" alt="" loading="lazy"></div>
+<div class="wrap">
+<h2>Live in one&nbsp;line.</h2>
+<div class="cmd"><code id="cmd" tabindex="0">curl -fsSL https://raw.githubusercontent.com/BokX1/Sage/master/install.sh | sudo bash</code><button class="btn" id="copy" type="button">Copy</button></div>
+<ol class="do"><li>Create a bot</li><li>Run the line</li><li>Type <b>/setup</b></li></ol>
+<a class="more" href="https://github.com/BokX1/Sage/blob/master/docs/INSTALL.md">Install guide</a>
+</div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+<ol class="fine" id="fine">
+<li>Staff check every call, and an admin gives the final yes. The record must show with 95% confidence that a rule is right at least 98% of the time, which takes 149 calls without a mistake. Reverse 3 of its last 50 actions and it goes back to suggesting.</li>
+<li>The default. Each server can choose from 0 to 14 days.</li>
+<li>Free models come with daily limits set by the provider. The price is an estimate for one rule on the default model, Jev on OpenRouter. Messages that need a closer look cost a little more.</li>
+</ol>
+<div class="links"><a href="terms/">Terms of service</a><a href="privacy/">Privacy policy</a><a href="https://github.com/BokX1/Sage/blob/master/SECURITY.md">Security</a><a href="https://github.com/BokX1/Sage/tree/master/docs">Docs</a><a href="https://github.com/BokX1/Sage/issues">Report a problem</a><a href="https://github.com/BokX1/Sage">GitHub</a></div>
+<p class="legal">Sage is open source under the MIT license. It is not made, endorsed or sponsored by Discord. All other names belong to their owners.</p>
+</div></footer>
+</body>
+</html>

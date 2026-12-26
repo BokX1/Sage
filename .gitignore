@@ -1,0 +1,20 @@
+node_modules/
+dist/
+coverage/
+data/
+*.tgz
+*.log
+*.db
+*.db-*
+
+# Secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# Local only
+.DS_Store
+.agent/
+/AGENTS.md
+/website/

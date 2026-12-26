@@ -1,0 +1,11 @@
+# Sage
+
+> A complete Discord moderation bot that you run on your own small server. Staff can use commands, or just talk to it. Open source (MIT), in alpha.
+
+Sage needs only Node 24 and one SQLite file, uses at most 128MB of memory and opens no ports. AI is optional. It proposes changes and staff apply them; AI rules must earn the right to act alone and never kick or ban.
+
+- [Install](https://github.com/BokX1/Sage/blob/master/docs/INSTALL.md)
+- [Commands and settings](https://github.com/BokX1/Sage/blob/master/docs/COMMANDS.md)
+- [How it works](https://github.com/BokX1/Sage/blob/master/docs/HOW-IT-WORKS.md)
+- [Terms of service](https://valkorym.com/sage/terms/)
+- [Privacy policy](https://valkorym.com/sage/privacy/)
