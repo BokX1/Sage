@@ -335,20 +335,32 @@ sup a{text-decoration:none;color:inherit;opacity:.75;padding:0 .15em}
 /* Terms and privacy */
 .paper{background:#fefcf2;color:var(--ink);color-scheme:light}
 .doc{width:min(740px,100% - 2*var(--gut));margin-inline:auto;padding-block:clamp(56px,8vw,112px)}
-.doc h1{font-size:clamp(42px,6.4vw,72px);line-height:1.02;letter-spacing:-.045em;font-weight:660}
+.doc h1{text-wrap:balance;font-size:clamp(42px,6.4vw,72px);line-height:1.02;letter-spacing:-.045em;font-weight:660}
 .doc .date{margin-top:16px;color:var(--soft)}
 .doc .short{margin:36px 0 12px;padding:26px 28px;border-radius:22px;background:#eff2d4}
 .doc .short h2{margin:0 0 10px;font-size:20px}
 .doc h2{margin:56px 0 14px;font-size:clamp(25px,2.6vw,32px);line-height:1.15;letter-spacing:-.03em;scroll-margin-top:80px}
 .doc h3{margin:28px 0 8px;font-size:18px;letter-spacing:-.015em}
 .doc p,.doc ul{margin:0 0 16px;line-height:1.62}
-.doc ul{display:grid;gap:9px}.doc li{padding-left:22px;position:relative}
+.doc ul,.doc ol{display:grid;gap:9px}.doc ol{margin:0 0 16px;padding-left:24px;line-height:1.62;list-style:decimal}.doc ol li{padding-left:5px}.doc ol li::before{display:none}.doc ol li::marker{color:#6d8a55;font-weight:620}
+.cover{display:block;width:100%;height:auto;margin:36px 0 0;border-radius:22px}.doc .from{margin-top:28px;color:var(--soft)}
+.try{display:flex;align-items:center;gap:24px;margin:56px 0 0;padding:24px 28px;border-radius:22px;background:var(--ink);color:#d9dccb}.doc .try p{flex:1;margin:0}.try b{color:#fff}.doc .try .btn{color:#040e08}
+.doc li{padding-left:22px;position:relative}
 .doc li::before{content:"";position:absolute;left:4px;top:.66em;width:6px;height:6px;border-radius:50%;background:#83a06a}
 .doc a{color:#436440}.doc code{background:#f0f0db;border-radius:5px;padding:1px 6px;font:.9em ui-monospace,"Cascadia Code",Consolas,monospace}
 .scroll{overflow-x:auto;margin:0 0 20px}
 .doc table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
 .doc th,.doc td{text-align:left;vertical-align:top;padding:13px 16px 13px 0;border-top:1px solid #e4e5cb}.doc th{border-top:0;color:var(--soft);font-weight:560;font-size:15px}
-.doc td:first-child{font-weight:560;width:36%}
+.doc td:first-child{font-weight:560;width:36%}.doc td:nth-last-child(4){width:18%}
+/* Questions and guides at the end of the main page */
+.ask{position:relative;z-index:1;background:#050c08;padding-block:clamp(72px,9vw,140px) clamp(24px,4vw,56px)}
+.ask h2{font-size:clamp(40px,6vw,84px);line-height:1;letter-spacing:-.05em}.ask h3{margin:clamp(64px,8vw,110px) 0 24px;font-size:clamp(26px,3vw,40px);letter-spacing:-.035em;scroll-margin-top:90px}
+.qa{margin-top:clamp(28px,4vw,52px);border-top:1px solid var(--line)}.qa details{border-bottom:1px solid var(--line)}
+.qa summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;font-size:clamp(18px,1.7vw,23px);font-weight:560;letter-spacing:-.02em;cursor:pointer;list-style:none}.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"";flex:none;width:15px;height:15px;background:linear-gradient(var(--leaf),var(--leaf)) 50%/100% 2px no-repeat,linear-gradient(var(--leaf),var(--leaf)) 50%/2px 100% no-repeat;transition:transform .25s}.qa [open] summary::after{transform:rotate(45deg)}
+.qa p{max-width:44em;padding:0 40px 26px 0;color:var(--dim);font-size:17px;line-height:1.6}.qa p a{color:var(--leaf)}
+.reads{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.reads a{display:block;border-radius:24px;overflow:hidden;background:#0d1a12;color:var(--text);text-decoration:none}.reads img{display:block;width:100%;height:auto;transition:transform .5s}.reads a:hover img{transform:scale(1.03)}.reads b{display:block;position:relative;background:#0d1a12;padding:18px 22px 22px;font-size:18px;line-height:1.3;font-weight:560;letter-spacing:-.02em}
+@media(max-width:760px){.reads{grid-template-columns:1fr}.try{display:block}.doc .try .btn{margin-top:16px}.scroll table{min-width:600px}}
 .lost{min-height:100svh;display:grid;place-content:center;justify-items:center;text-align:center;padding:40px var(--gut);gap:14px}
 .lost img{height:44svh;-webkit-mask:linear-gradient(#000 88%,transparent);mask:linear-gradient(#000 88%,transparent)}
 

@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sage. Discord moderation you can talk to.</title>
-<meta name="description" content="Run your whole Discord server with a sentence. Sage is the moderation bot you can talk to. Free, open source and yours to host.">
+<title>Sage: the free Discord moderation bot you can talk to</title>
+<meta name="description" content="A free, open source Discord moderation bot that you host yourself. Stop raids, rescue hacked members and change any setting in plain words.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://valkorym.com/sage/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sage">
-<meta property="og:title" content="Sage. Moderation you can talk to.">
-<meta property="og:description" content="Run your whole Discord server with a sentence.">
+<meta property="og:title" content="Sage. Discord moderation you can talk to.">
+<meta property="og:description" content="Run your whole Discord server with a sentence. Free, open source and yours to host.">
 <meta property="og:url" content="https://valkorym.com/sage/">
 <meta property="og:image" content="https://valkorym.com/sage/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -21,7 +22,8 @@
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="leaf/08.webp" as="image">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://valkorym.com/sage/#site","name":"Sage","url":"https://valkorym.com/sage/"},{"@type":"SoftwareApplication","name":"Sage","url":"https://valkorym.com/sage/","image":"https://valkorym.com/sage/og.png","description":"A free, open source Discord moderation bot that you host yourself and can talk to in plain words.","applicationCategory":"UtilitiesApplication","operatingSystem":"Linux","softwareVersion":"0.1.0-alpha.1","license":"https://opensource.org/license/mit","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Bok","url":"https://valkorym.com/"},"sameAs":"https://github.com/BokX1/Sage"}]}</script>
 <script src="site.js?v=4" defer></script>
 </head>
 <body>
@@ -209,6 +211,25 @@
 <a class="more" href="https://github.com/BokX1/Sage/blob/master/docs/INSTALL.md">Install guide</a>
 </div>
 </section>
+
+<section class="ask" id="questions"><div class="wrap">
+<h2>Good questions.</h2>
+<div class="qa">
+<details><summary>Is Sage really free?</summary><p>Yes. It’s open source under the MIT license, and there is no paid version. You pay for your own server, and for AI only if you pick a paid model.</p></details>
+<details><summary>Can I just invite it?</summary><p>No. You run your own copy, so your members’ messages stay on your server. You need a small Linux server, a Discord bot token and one line in a terminal. The <a href="https://github.com/BokX1/Sage/blob/master/docs/INSTALL.md">install guide</a> shows each step.</p></details>
+<details><summary>Do I need AI to use it?</summary><p>No. Raid protection, filters, appeals, tickets, levels and every command work without it. AI adds the part where you talk to Sage, and rules that you write in plain words.</p></details>
+<details><summary>Can the AI ban my members?</summary><p>No. AI rules can never kick or ban anyone. When you ask Sage for something, it shows you what will change and waits for you to press Apply.</p></details>
+<details><summary>Can it replace MEE6, Carl-bot or Dyno?</summary><p>For moderation, levels, welcome messages and role buttons, it can. It has no music and no web dashboard. See how it <a href="guides/self-hosted-discord-bots/">compares with other bots you can host</a>.</p></details>
+<details><summary>Who can read our messages?</summary><p>Sage keeps them on your server for 7 days, and you can set that to 0. If you turn on AI, the messages it reads go to the provider you chose. The <a href="privacy/">privacy policy</a> has the details.</p></details>
+<details><summary>Is it ready for my server?</summary><p>It’s an early alpha. Try it on a test server first, and <a href="https://github.com/BokX1/Sage/issues">tell us what breaks</a>.</p></details>
+</div>
+<h3 id="guides">Worth a read</h3>
+<div class="reads">
+<a href="guides/stop-discord-raid/"><img src="art/share-raid.jpg" width="1200" height="630" alt="" loading="lazy"><b>How to stop a Discord&nbsp;raid</b></a>
+<a href="guides/hacked-discord-account/"><img src="art/share-hacked.jpg" width="1200" height="630" alt="" loading="lazy"><b>A member’s account got&nbsp;hacked</b></a>
+<a href="guides/self-hosted-discord-bots/"><img src="art/share-bots.jpg" width="1200" height="630" alt="" loading="lazy"><b>Bots you can host yourself,&nbsp;compared</b></a>
+</div>
+</div></section>
 </main>
 
 <footer class="foot"><div class="wrap">
@@ -217,7 +238,7 @@
 <li>The default. Each server can choose from 0 to 14 days.</li>
 <li>Free models come with daily limits set by the provider. The price is an estimate for one rule on the default model, Jev on OpenRouter. Messages that need a closer look cost a little more.</li>
 </ol>
-<div class="links"><a href="terms/">Terms of service</a><a href="privacy/">Privacy policy</a><a href="https://github.com/BokX1/Sage/blob/master/SECURITY.md">Security</a><a href="https://github.com/BokX1/Sage/tree/master/docs">Docs</a><a href="https://github.com/BokX1/Sage/issues">Report a problem</a><a href="https://github.com/BokX1/Sage">GitHub</a></div>
+<div class="links"><a href="#guides">Guides</a><a href="terms/">Terms of service</a><a href="privacy/">Privacy policy</a><a href="https://github.com/BokX1/Sage/blob/master/SECURITY.md">Security</a><a href="https://github.com/BokX1/Sage/tree/master/docs">Docs</a><a href="https://github.com/BokX1/Sage/issues">Report a problem</a><a href="https://github.com/BokX1/Sage">GitHub</a></div>
 <p class="legal">Sage is open source under the MIT license. It is not made, endorsed or sponsored by Discord. All other names belong to their owners.</p>
 </div></footer>
 </body>

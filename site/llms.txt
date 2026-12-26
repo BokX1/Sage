@@ -9,3 +9,9 @@ Sage needs only Node 24 and one SQLite file, uses at most 128MB of memory and op
 - [How it works](https://github.com/BokX1/Sage/blob/master/docs/HOW-IT-WORKS.md)
 - [Terms of service](https://valkorym.com/sage/terms/)
 - [Privacy policy](https://valkorym.com/sage/privacy/)
+
+## Guides
+
+- [How to stop a Discord raid](https://valkorym.com/sage/guides/stop-discord-raid/)
+- [A member's Discord account got hacked](https://valkorym.com/sage/guides/hacked-discord-account/)
+- [Self-hosted Discord moderation bots, compared](https://valkorym.com/sage/guides/self-hosted-discord-bots/)

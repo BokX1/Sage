@@ -161,6 +161,7 @@ No Docker and no dashboard. Everything is built on Node 24 itself.
 | [🚀 Install](docs/INSTALL.md) | Create the bot, install it, update it, back it up, and choose AI keys |
 | [💬 Commands and settings](docs/COMMANDS.md) | Everything Sage can do, and who may use it |
 | [⚙️ How it works](docs/HOW-IT-WORKS.md) | How messages are judged, privacy, and working on the code |
+| 🛟 Guides | [Stop a Discord raid](https://valkorym.com/sage/guides/stop-discord-raid/) · [Help a hacked member](https://valkorym.com/sage/guides/hacked-discord-account/) · [Compare self-hosted bots](https://valkorym.com/sage/guides/self-hosted-discord-bots/) |
 | [✅ Discord developer portal](docs/DISCORD-PORTAL.md) | What to fill in, and how to get a public Sage approved |
 | [🔒 Security](SECURITY.md) | What protects your server, and how to report a problem |
 | [📝 Changelog](CHANGELOG.md) | What changed |

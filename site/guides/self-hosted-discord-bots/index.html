@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Self-hosted Discord moderation bots compared (2026) · Sage</title>
+<meta name="description" content="Red, YAGPDB, Zeppelin, ModBot and Sage side by side: license, what you need to run them, and which one fits your server.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#f3f3ea">
+<link rel="canonical" href="https://valkorym.com/sage/guides/self-hosted-discord-bots/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sage">
+<meta property="og:title" content="Self-hosted Discord moderation bots, compared">
+<meta property="og:description" content="Red, YAGPDB, Zeppelin, ModBot and Sage side by side: license, what you need to run them, and which one fits your server.">
+<meta property="og:url" content="https://valkorym.com/sage/guides/self-hosted-discord-bots/">
+<meta property="og:image" content="https://valkorym.com/sage/art/share-bots.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A potato with a network cable plugged into it">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=6">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Self-hosted Discord moderation bots, compared","description":"Red, YAGPDB, Zeppelin, ModBot and Sage side by side: license, what you need to run them, and which one fits your server.","image":"https://valkorym.com/sage/art/share-bots.jpg","datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Person","name":"Bok","url":"https://valkorym.com/"},"mainEntityOfPage":"https://valkorym.com/sage/guides/self-hosted-discord-bots/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Sage","item":"https://valkorym.com/sage/"},{"@type":"ListItem","position":2,"name":"Self-hosted Discord moderation bots, compared","item":"https://valkorym.com/sage/guides/self-hosted-discord-bots/"}]}]}</script>
+</head>
+<body class="paper">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top light"><div class="wrap">
+<a class="brand" href="../../"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#9bb67a" d="M12 1.5c5.2 4 7 8.2 6 12.3-.8 3.2-3.1 5.2-6 5.7-2.9-.5-5.2-2.5-6-5.7-1-4.1.8-8.3 6-12.3Z"/><path fill="none" stroke="#ecf6ca" stroke-width="1.3" stroke-linecap="round" d="M12 6.5V23M12 11.5l3-2.6M12 11.5 9 8.9M12 15.7l3.7-3.2M12 15.7l-3.7-3.2"/></svg>Sage</a>
+<nav aria-label="Main"><a href="../../#talk">See it work</a><a href="../../#price">Price</a><a href="https://github.com/BokX1/Sage">GitHub</a></nav>
+<a class="btn" href="../../#install">Get Sage</a>
+</div></header>
+<main class="doc" id="main">
+<h1>Self-hosted Discord moderation bots, compared</h1>
+<p class="date">Updated <time datetime="2026-12-26">December 26, 2026</time></p>
+<img class="cover" src="../../art/share-bots.jpg" width="1200" height="630" alt="A potato with a network cable plugged into it">
+<p class="from">We make Sage, so read this with that in mind. We took the facts about the other bots from their own pages on December 26, 2026. If something is wrong or old, <a href="https://github.com/BokX1/Sage/issues/new">tell us</a> and we’ll fix it.</p>
+<div class="short"><h2>The short version</h2><ul>
+<li><b>Music, games and plugins:</b> Red.</li>
+<li><b>A control panel and custom commands with logic:</b> YAGPDB.</li>
+<li><b>A very large server with a big team:</b> Zeppelin.</li>
+<li><b>Simple moderation you can also just invite:</b> ModBot.</li>
+<li><b>Settings in plain words, previews and Undo, on a tiny server:</b> Sage, if you’re fine with an alpha.</li>
+</ul></div>
+
+<h2 id="table">Side by side</h2>
+<div class="scroll"><table>
+<thead><tr><th>Bot</th><th>License</th><th>What you need</th><th>How you set it up</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/Cog-Creators/Red-DiscordBot">Red</a></td><td>GPL-3.0</td><td>Python on Windows, macOS or Linux</td><td>Commands in Discord</td></tr>
+<tr><td><a href="https://github.com/botlabs-gg/yagpdb">YAGPDB</a></td><td>MIT</td><td>Go, PostgreSQL and Redis, or Docker</td><td>Web control panel</td></tr>
+<tr><td><a href="https://github.com/ZeppelinBot/Zeppelin">Zeppelin</a></td><td>Elastic 2.0</td><td>Docker, with MySQL</td><td>Web dashboard</td></tr>
+<tr><td><a href="https://github.com/aternosorg/modbot">ModBot</a></td><td>MIT</td><td>MySQL or MariaDB, with or without Docker</td><td>Commands in Discord</td></tr>
+<tr><td><a href="https://github.com/BokX1/Sage">Sage</a></td><td>MIT</td><td>A Linux server. Nothing else</td><td>Commands, or plain words</td></tr>
+</tbody></table></div>
+<p>All five had new code in December 2026. Zeppelin’s license lets you read and run the code, but it limits offering it to others as a service, so it isn’t open source in the strict sense.</p>
+
+<h2 id="why">Why host a bot yourself?</h2>
+<ul>
+<li><b>Your members’ messages stay with you.</b> A moderation bot reads everything. It’s better when that happens on your own server.</li>
+<li><b>No premium tier.</b> You pay for the server, not for features.</li>
+<li><b>It doesn’t change overnight.</b> You decide when to update.</li>
+</ul>
+<p>The price is that you look after it. If nobody on your team wants to run a server, use a hosted bot. That is a perfectly good choice.</p>
+
+<h2 id="each">Which one fits you?</h2>
+<h3>Red</h3>
+<p>The oldest name here, and the most flexible. It does moderation, music, trivia and stream alerts, and its community has written plugins for nearly everything. You put together the bot you want, which also means there is more to choose and keep up to date.</p>
+<h3>YAGPDB</h3>
+<p>Short for “Yet Another General Purpose Discord Bot”. It’s strong at custom commands and feeds, and you set it up in a web panel. To run it yourself you look after two databases and a web server, too.</p>
+<h3>Zeppelin</h3>
+<p>Made for big servers. It has detailed cases, deep automod settings and permissions for each level of staff. Most of that lives in a config you write yourself, so plan some time for it.</p>
+<h3>ModBot</h3>
+<p>Made by Aternos for their own servers. It has strikes, bad words, phishing links and auto-replies, and warns you when another moderator has just punished the same person. You can invite their copy first and host it later.</p>
+<h3>Sage</h3>
+<p>You tell it what you want, it shows what will change, and nothing happens until you press Apply. Almost everything has an Undo button. It also <a href="../stop-discord-raid/">pauses invites in a raid</a>, <a href="../hacked-discord-account/">rescues hacked members</a> and has appeals, tickets and levels. It runs as one process with one file, in at most 128MB of memory. AI is optional.</p>
+
+<h2 id="not">When not to pick Sage</h2>
+<ul>
+<li>You need something proven. Sage is in alpha, and the others have years behind them.</li>
+<li>You want music, games or a web dashboard. It has none of them.</li>
+<li>You don’t have a Linux server. It doesn’t run on Windows or macOS.</li>
+</ul>
+
+<h2 id="mee6">Is one of these a free MEE6 alternative?</h2>
+<p>MEE6 is a hosted bot with a paid <a href="https://wiki.mee6.xyz/premium">Premium</a> plan. You add it and it works, with no server to run. If you came here because of the price and you have a small server, any of the five can replace its moderation. For levels, role buttons and welcome messages as well, look at Sage first, or build it from Red’s plugins.</p>
+
+<aside class="try"><p><b>Sage is a free Discord moderation bot that you can talk to.</b> Open source, no premium tier, now in alpha.</p><a class="btn" href="../../">See Sage</a></aside>
+
+<h2 id="more">Read next</h2>
+<ul><li><a href="../stop-discord-raid/">How to stop a Discord raid</a></li><li><a href="../hacked-discord-account/">A member’s Discord account got hacked</a></li></ul>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="links"><a href="../../">Sage</a><a href="../../terms/">Terms of service</a><a href="../../privacy/">Privacy policy</a><a href="https://github.com/BokX1/Sage/tree/master/docs">Docs</a><a href="https://github.com/BokX1/Sage/issues">Report a problem</a><a href="https://github.com/BokX1/Sage">GitHub</a></div>
+<p class="legal">Sage is open source under the MIT license. It is not made, endorsed or sponsored by Discord. All other names belong to their owners.</p>
+</div></footer>
+</body>
+</html>
