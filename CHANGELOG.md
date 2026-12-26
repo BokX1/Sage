@@ -4,6 +4,8 @@ This file follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.1.0-alpha.1] - 2026-12-26
+
 Sage was rebuilt from scratch as a moderation bot. It is a new program: settings and data from version 1 are not carried over.
 
 ### Added
@@ -19,7 +21,7 @@ Sage was rebuilt from scratch as a moderation bot. It is a new program: settings
 - Works with OpenAI, Claude, DeepSeek, Kimi, OpenRouter, or any provider or own server that offers Open Responses or Claude's format (`AI_URL`). One OpenAI or Claude key is now enough for talking and your own rules.
 - `AI_RULES_MODEL` chooses the model that checks your rules, including free and open ones on OpenRouter.
 - `/privacy` shows members what Sage keeps about them and lets them delete it. They can also ask staff to delete the rest, which an admin does with `/forget`.
-- A new website at valkorym.com/sage, with terms of service and a privacy policy, and a guide to Discord's developer portal. `/privacy` links to the policy there.
+- A new website at valkorym.com/sage, with terms of service, a privacy policy, and guides for raids, hacked accounts and choosing a bot. There is also a guide to Discord's developer portal. `/privacy` links to the policy there.
 - A one-line installer for Ubuntu and Oracle Linux, and a `sage` command for updates, rollback, backups and removal.
 
 ### Changed
